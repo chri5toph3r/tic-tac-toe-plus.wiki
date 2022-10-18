@@ -37,4 +37,22 @@ board.write_board()
 
 ### `write_symbol(col, row, symbol=None)`
 
-Writes a `symbol` if given or `turn_symbol` if not, inside the `Sector.symbols_written[self.id]` dictionary
+Writes a `symbol` if given or `turn_symbol` (defalut is 'o') if not, inside the `Sector.symbols_written[self.id]` dictionary. Key to it is a tuple of (`col`, `row`).
+
+***Input:***
+```
+sector.write_board()
+sector.write_symbol(0, 1, 'x')
+sector.write_board()
+```
+
+***Output:***
+```
+(1, 2)
+- - - 
+- - - 
+- - - 
+(1, 2)
+- - - 
+x - - 
+- - - 
