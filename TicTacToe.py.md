@@ -77,7 +77,9 @@ sector.write_board()
 
 ***
 
-### `write_symbol(col, row, symbol=None) -> Boolean`
+### `write_symbol()`
+`write_symbol(col, row, symbol=None) -> Boolean`
+
 Writes a `symbol` if given or `turn_symbol` (defalut is 'o') if not, inside the `Sector.symbols_written[self.id]` dictionary. Key to it is a tuple of (`col`, `row`). Returns True if symbol has been written, False otherwise.
 
 ***Input:***
@@ -103,7 +105,9 @@ x - -
 
 ***
 
-### `check_winner() -> Integer`
+### `check_winner()`
+`check_winner() -> Integer`
+
 Checks the status of the object's board. Returns 0 if no one won, 1 when there's a winner (does not return winner's symbol), -1 if there's a draw (only when the board is full and nobody won)
 
 ***Input:***
@@ -154,10 +158,14 @@ Default set to 4, 4 which means freetake (you can place a symbol on every sector
 
 ## `Board()` methods:
 
-### `check_sector(sector_col, sector_row, next_sector_to) -> Boolean`
+### `check_sector()`
+`check_sector(sector_col, sector_row, next_sector_to) -> Boolean`
+
 Checks if the correct sector has been chosen. If it's not freetake, returns True if `(sector_col, sector_row)` is the `self.next_sector`, otherwise unless the `Sector.board_turn` is 0, which means it returns True if `(sector_col, sector_row)` is not (1, 1), the function returns True if the `(sector_col, sector_row)` sector is not already finished. If the `status` variable is True at the end of the function, the `Sector.next_sector` is being set to `next_sector_to`.
 
 ***
 
-### `next_turn(tile_col, tile_row)`
+### `next_turn()`
+`next_turn(tile_col, tile_row)`
+
 Increases `Sector.board_turn` by one, sets `Sector.turn_symbol` to the next symbol from `Sector.symbols` list. Sets `self.next_sector` to 4, 4 if `(tile_col, tile_row)` sector is finished, otherwise sets it to `tile_col, tile_row`.
