@@ -168,4 +168,4 @@ Checks if the correct sector has been chosen. If it's not freetake, returns True
 ### `next_turn()`
 `next_turn(tile_col, tile_row)`
 
-Increases `Sector.board_turn` by one, sets `Sector.turn_symbol` to the next symbol from `Sector.symbols` list. Sets `self.next_sector` to 4, 4 if `(tile_col, tile_row)` sector is finished, otherwise sets it to `tile_col, tile_row`.
+Increases `Sector.board_turn` by one, sets `Sector.turn_symbol` to the next symbol from `Sector.symbols` list. Sets `self.next_sector` to 4, 4 if `(tile_col, tile_row)` sector is finished, otherwise sets it to `tile_col, tile_row`. Returns self.next_sector variable.
