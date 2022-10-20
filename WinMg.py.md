@@ -1,5 +1,47 @@
 # `Pen()`
 
+## WinMg.py global variables:
+
+### General window variables
+
+***
+
+### Thin lines variables
+
+***
+
+### Thick lines variables
+
+***
+
+### Symbols general variables
+
+***
+
+### Miscellaneous variables
+
+***
+
+### Size variables
+
+***
+
+### Screen message variables
+
+***
+
+### Watermark variables
+
+***
+
+### General cursor variables (commented out)
+
+***
+
+### Symbol cursors variables (commented out)
+
+***
+
 ## `Pen()` instance variables:
 
 ### `self.tiles_rects`
