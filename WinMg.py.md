@@ -2,43 +2,84 @@
 
 ## WinMg.py global variables:
 
-### General window variables
+### General window variables:
+* `win_title`
+* `icon`
+* `win_size`
+* `bg_color`
 
 ***
 
-### Thin lines variables
+### Thin lines variables:
+* `line_quantity`
+* `line_width`
+* `line_color`
+***
+
+### Thick lines variables:
+* `big_line_quantity`
+* `big_line_width`
+* `big_line_color`
 
 ***
 
-### Thick lines variables
+### Symbols general variables:
+* `circle_color`
+* `square_color`
+* `symbol_width`
 
 ***
 
-### Symbols general variables
+### Miscellaneous variables:
+* `shadow_color`
+* `rect_diff`
 
 ***
 
-### Miscellaneous variables
+### Size variables:
+* `tile_size`
+* `sector_size`
 
 ***
 
-### Size variables
+### Screen message variables:
+* `info_font_size`
+* `info_font`
+* `info_aa`
+* `info_color`
+* `info_bg`
+* `info_coords`
 
 ***
 
-### Screen message variables
+### Watermark variables:
+* `watermark_font`
+* `watermark_txt`
+* `watermark_color`
+* `watermark_coords`
 
 ***
 
-### Watermark variables
+### General cursor variables (commented out):
+* `cur_img_width`
+* `cur_img_r`
+* `cur_img_ln_width`
 
 ***
 
-### General cursor variables (commented out)
+### Symbol cursors variables (commented out):
+* `circle_surf`
+* `circle`
+* `square_surf`
+* `square`
 
 ***
 
-### Symbol cursors variables (commented out)
+### Crayon cursors variables:
+* `circle_img`
+* `circle`
+* `square_img`
+* `square`
 
 ***
 
